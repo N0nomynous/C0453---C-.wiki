@@ -1,5 +1,5 @@
-WIKI Home Page of: Noman Syed - 22233439
+## WIKI Home Page of: Noman Syed - 22233439
 
-Course: BSc Computer Science
+## Course: BSc Computer Science
 
-Course Number: C0453
+## Course Number: C0453
