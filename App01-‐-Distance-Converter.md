@@ -71,6 +71,26 @@ Screen shots showing that the outstanding features are working
 
 #### App 2
 
+![image](https://github.com/N0nomynous/C0453---C-/assets/145754875/6cd837a4-4528-4fe2-aada-d48a0d28b970)
+
+#### App 3
+
+![image](https://github.com/N0nomynous/C0453---C-/assets/145754875/abdbabe7-35af-4883-967f-820d9d78e117)
+![image](https://github.com/N0nomynous/C0453---C-/assets/145754875/26741e44-c586-4b5d-80ce-aeea1bf8fd60)
+![image](https://github.com/N0nomynous/C0453---C-/assets/145754875/d57f66ea-73ab-484f-9a14-4ffc886325e7)
+![image](https://github.com/N0nomynous/C0453---C-/assets/145754875/74feb95e-120e-4495-9b9a-8dc5eb34eb3f)
+
+#### App 4
+
+![image](https://github.com/N0nomynous/C0453---C-/assets/145754875/4b3d4abc-9e60-4549-a8bc-192418d0e642)
+![image](https://github.com/N0nomynous/C0453---C-/assets/145754875/3947303e-507d-45b4-bb53-382fef053d4c)
+![image](https://github.com/N0nomynous/C0453---C-/assets/145754875/874ce4dc-c92a-4b21-b2c0-9eae1216328c)
+![image](https://github.com/N0nomynous/C0453---C-/assets/145754875/4d059991-be1f-4f33-b344-da0ccfa4b406)
+![image](https://github.com/N0nomynous/C0453---C-/assets/145754875/20cad547-bed7-4ac3-a8d7-e2de8d14c63e)
+![image](https://github.com/N0nomynous/C0453---C-/assets/145754875/7224a632-3455-44a7-9f5d-787c1df6970b)
+![image](https://github.com/N0nomynous/C0453---C-/assets/145754875/0c44e69a-f1db-4fbe-acc9-dd85c2bdccc4)
+![image](https://github.com/N0nomynous/C0453---C-/assets/145754875/881b0c0d-c086-4c11-bef7-7bfa8384f27c)
+![image](https://github.com/N0nomynous/C0453---C-/assets/145754875/3f978dec-b985-4e4c-a8df-41daa174ab5b)
 
 
 ## Feature Testing
