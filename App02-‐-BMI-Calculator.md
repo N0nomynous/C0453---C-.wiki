@@ -74,33 +74,31 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ### Black Box **OR** Unit Tests 
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
-| 02 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 03 | Normal weight | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 04 | Normal weight | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 05 | Overweight | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 06 | Overweight | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 07 | Obese Class 1 | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 08 | Obese Class I | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 09 | Obese Class 2| height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 10 | Obese Class 2 | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 11 | Obese Class 3 | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 12 | Obese Class 3 | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 13 | Underweight | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 14 | Underweight | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 15 | Normal weight | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 16 | Normal weight | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 17 | Overweight | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 18 | Overweight | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 19 | Obese Class 1 | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 20 | Obese Class I | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 21 | Obese Class 2| height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 22 | Obese Class 2 | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 23 | Obese Class 3 | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 24 | Obese Class 3 | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
+| 01 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 | 17 | Successful |
+| 02 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 | 18 | Successful |
+| 03 | Normal weight | height = 1.7, weight = 60 | BMI = 18 | 18 | Successful |
+| 04 | Normal weight | height = 1.6, weight = 62 | BMI = 24.22 | 24.22 | Successful |
+| 05 | Overweight | height = 1.6, weight = 70 | BMI = 27.34 | 27.34 | Successful |
+| 06 | Overweight | height = 1.67, weight = 72 | BMI = 25.82 | 25.82 | Successful |
+| 07 | Obese Class I | height = 1.6, weight = 78 | BMI = 30.47 | 30.47 | Successful |
+| 08 | Obese Class I | height = 1.5, weight = 77 | BMI = 34.22 | 34.22 | Successful |
+| 09 | Obese Class 2| height = 1.5, weight = 88 | BMI = 39.11 | 39.11 | Successful |
+| 10 | Obese Class 2 | height = 1.65, weight = 99 | BMI = 36.36 | 36.36 | Successful |
+| 11 | Obese Class 3 | height = 1.7, weight = 120 | BMI = 41.52 | 41.52 | Successful |
+| 12 | Obese Class 3 | height = 1.8, weight = 133 | BMI = 41.05 | 41.05 | Successful |
 
 ![image](https://github.com/N0nomynous/C0453---C-/assets/145754875/83042c46-9d4b-4099-b23f-7de192b8c7b5)
 ![image](https://github.com/N0nomynous/C0453---C-/assets/145754875/6458623e-160b-4a03-9ea8-91da2137790d)
+![image](https://github.com/N0nomynous/C0453---C-/assets/145754875/83c97b41-cbeb-4389-9154-3c4a0a64b386)
+![image](https://github.com/N0nomynous/C0453---C-/assets/145754875/ef983608-0e50-4b87-9a00-a4e327d5367b)
+![image](https://github.com/N0nomynous/C0453---C-/assets/145754875/6dd3da97-31a4-4ff1-be91-85699f275219)
+![image](https://github.com/N0nomynous/C0453---C-/assets/145754875/a3b788fa-aff6-4c01-a048-375eafcbb7f4)
+![image](https://github.com/N0nomynous/C0453---C-/assets/145754875/d273d1bc-017b-413a-a8b4-9b0713bbe303)
+![image](https://github.com/N0nomynous/C0453---C-/assets/145754875/fec037a9-1a9f-4c66-8fc5-a70b811fe8d3)
+![image](https://github.com/N0nomynous/C0453---C-/assets/145754875/83bce50a-0031-488b-b743-a96e7be6378a)
+![image](https://github.com/N0nomynous/C0453---C-/assets/145754875/7e556dee-c1f2-4a06-b885-dfcf518d688e)
+![image](https://github.com/N0nomynous/C0453---C-/assets/145754875/b136c08d-7416-4f82-9dd6-0b3cfdfb6cc2)
+![image](https://github.com/N0nomynous/C0453---C-/assets/145754875/b8da97d4-d8d5-438b-82df-c3b5a1a3a1d2)
 
 
 
@@ -109,8 +107,8 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Program should display more detail about the user
+2. Calculate more accurately
+3. define custom BMI to suit the users needs
+4. save feature
+5. better gui
