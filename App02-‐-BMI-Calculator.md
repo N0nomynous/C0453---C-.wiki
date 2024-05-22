@@ -100,6 +100,8 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 | 24 | Obese Class 3 | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
 
 ![image](https://github.com/N0nomynous/C0453---C-/assets/145754875/83042c46-9d4b-4099-b23f-7de192b8c7b5)
+![image](https://github.com/N0nomynous/C0453---C-/assets/145754875/6458623e-160b-4a03-9ea8-91da2137790d)
+
 
 
 *The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*     
