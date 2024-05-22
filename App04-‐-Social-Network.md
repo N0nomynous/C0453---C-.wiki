@@ -63,9 +63,9 @@ The user can:-
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. There could be a features asking the user to input another comment if he wants
+2. more file formats could be supported
+3. emoji support can be considered for reaction
+4. notifications for post owners would be a very good addition
+5. be able to post or comment multiple things simultaneously
 
