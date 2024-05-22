@@ -117,6 +117,18 @@ For the advanced features there should be 6 unit tests and the screen shot below
 | 11 | Feet to Metres | feet = 6.56168 | 2.0 | 2.0 | Test has been successful |
 | 12 | Feet to Metres | feet = 3.3 | 1.01 | 1.01 | Test has been successful |
 
+![image](https://github.com/N0nomynous/C0453---C-/assets/145754875/d9732065-0e5f-40ae-ab9d-aee63f488cfa)
+![image](https://github.com/N0nomynous/C0453---C-/assets/145754875/897eb9fd-f829-49e7-b87b-514ac2b5996d)
+![image](https://github.com/N0nomynous/C0453---C-/assets/145754875/6cf53f19-39cd-4dd0-b7e6-fcab12d66d62)
+![image](https://github.com/N0nomynous/C0453---C-/assets/145754875/8fe0d6ff-8091-4afc-aa20-21d3fef7400a)
+![image](https://github.com/N0nomynous/C0453---C-/assets/145754875/2606021f-9fc5-4a05-989d-68278258d0b1)
+![image](https://github.com/N0nomynous/C0453---C-/assets/145754875/8e07b379-f4d0-4de1-98fc-18d09ca2f5b7)
+![image](https://github.com/N0nomynous/C0453---C-/assets/145754875/fb6e21df-042e-44a5-8f66-a5c4bee48712)
+![image](https://github.com/N0nomynous/C0453---C-/assets/145754875/67ddc17d-02fe-452e-a9e6-9f2e248d65c3)
+
+
+
+
 ### Invalid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
@@ -124,7 +136,11 @@ For the advanced features there should be 6 unit tests and the screen shot below
 | 02 | Invalid distance | miles = -50 | Error Message & repeat | "Invalid Input! Please enter a valid number" | Test has been completed successfully |
 | 03 | Invalid unit choice | choice = 55 | Error Message & & repeat | "Invalid Input! Please enter a valid number" | Test has been completed successfully |
 
+#### Invalid Test 1 & 2
+![image](https://github.com/N0nomynous/C0453---C-/assets/145754875/5c1139f6-be66-4e56-b86c-c2428a53d61c)
 
+#### Invalid Test 3
+![image](https://github.com/N0nomynous/C0453---C-/assets/145754875/11c88c14-74f8-4705-a4a7-12bfe0037e5b)
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
