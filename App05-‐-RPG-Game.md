@@ -40,10 +40,6 @@ The game must be based on an Object-Oriented approach using at least three class
 ## Game Class Diagram 
 ![image](https://github.com/N0nomynous/C0453---C-/assets/145754875/722b48e1-e977-460a-8e98-dd0db7c1eaba)
 
-# Game Testing
-## Example Finished Game
-![Andrei's 3rd Game](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App05Template.JPG)
-
 ## Screen Shots
 #### Game just started
 ![image](https://github.com/N0nomynous/C0453---C-/assets/145754875/87e21a13-a68a-4740-9400-5c58048500e5)
@@ -72,7 +68,7 @@ https://github.com/N0nomynous/C0453---C-/assets/145754875/195550ce-bab6-4473-af1
 # Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
 1. The game could contain a timer
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+2. The player could contain a health bar
+3. The Game could have several levels
+4. A main menu could be added
+5. Music or sound effects could be added
