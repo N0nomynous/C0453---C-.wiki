@@ -18,7 +18,8 @@ The game must be based on an Object-Oriented approach using at least three class
 ## Advanced Features
 6. The game contains fixed objects such as walls, trees, rocks.
 7. The game contains collision detection between the player object and other objects
-8. The game can spawn enemies
+8. The game can spawn enemies & continue to spawn them after a certain amount of time.
+9.The game contains teleporters that spawn the player back at the start of the game (can be useful or an obstacle)
 
 # Game Analysis & Design
 ## Game Use Case Diagram 
@@ -43,7 +44,17 @@ The game must be based on an Object-Oriented approach using at least three class
 ![Andrei's 3rd Game](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App05Template.JPG)
 
 ## Screen Shots
-*At least 4 screen shots Game start, middle and end
+####Game just started
+![image](https://github.com/N0nomynous/C0453---C-/assets/145754875/87e21a13-a68a-4740-9400-5c58048500e5)
+####Collected first Burger
+![image](https://github.com/N0nomynous/C0453---C-/assets/145754875/0d5c01ca-c501-4526-b28a-476700d8717b)
+####Collected second Burger
+![image](https://github.com/N0nomynous/C0453---C-/assets/145754875/be45e4e3-c245-41b4-b28b-3d6f71e05ecb)
+####Collected third Burger & flew into teleporter
+![image](https://github.com/N0nomynous/C0453---C-/assets/145754875/cc45ca12-081e-4ecd-a15f-83544a29cf9d)
+
+
+
 *A live demonstration or video of winning the game*
 *A live demonstration or video example of loosing the game*
 
