@@ -23,7 +23,7 @@ The game must be based on an Object-Oriented approach using at least three class
 
 # Game Analysis & Design
 ## Game Use Case Diagram 
-*This must include all the proposed features, your tutor must mark it in week 11 before coding starts*
+![image](https://github.com/N0nomynous/C0453---C-/assets/145754875/3580ad95-0113-43ba-a9de-b809595e7679)
 
 ## Use Case Descriptions 
 *This must be created before coding starts and you tutor should mark it before you start coding in week 11*
