@@ -37,14 +37,12 @@ Only one of the the following features is required to achieve an outstanding app
 ([See Unit Converters](https://www.unitconverters.net/))
 
 ## UML Design
-![image](https://github.com/N0nomynous/C0453---C-/assets/145754875/5e0bff5c-96d9-4c1f-973e-1e7e1c1b2310)
-
 ### Activity Diagram
 *The student should replace this diagram with their own activity or use case diagram using a different colour other than blue.*
 ![Screenshot 2024-05-03 094157](https://github.com/N0nomynous/C0453---C-/assets/145754875/89de5145-7439-4772-a896-4fbbcf37c33c)
 
 ### Class Diagram
-*The student should add a Class diagram of their completed App01 here*
+![image](https://github.com/N0nomynous/C0453---C-/assets/145754875/a6e587c6-e6af-4376-b9f8-895cd07e997b)
 
 ## Required Screen Shots
 ### Screen Shot 1 
