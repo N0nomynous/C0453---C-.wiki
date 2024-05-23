@@ -59,8 +59,15 @@ The game must be based on an Object-Oriented approach using at least three class
 ![image](https://github.com/N0nomynous/C0453---C-/assets/145754875/b61cc1ee-db15-47b8-8765-e8cf4c439a6c)
 
 
-*A live demonstration or video of winning the game*
-*A live demonstration or video example of loosing the game*
+### Live Demonstration:
+
+### Lose
+https://github.com/N0nomynous/C0453---C-/assets/145754875/80c0f697-7078-4671-a7ec-72733bac3212
+
+https://github.com/N0nomynous/C0453---C-/assets/145754875/7345df0d-a304-4402-b99a-75c65182edc4
+
+### Win
+https://github.com/N0nomynous/C0453---C-/assets/145754875/195550ce-bab6-4473-af14-792ed481d187
 
 # Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
