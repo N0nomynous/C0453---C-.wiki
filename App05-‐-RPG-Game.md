@@ -6,8 +6,6 @@ This App will be a game where the story is pretty simple, you are superman who w
 ![image](https://github.com/N0nomynous/C0453---C-/assets/145754875/dbb2af0d-a872-422c-9fb7-7fa474d3e414)
 
 # General Game Requirements
-*The student must remove these general features and replace them with a specific game summary and list of proposed specific game features to gain the marks.  The deadline is Week 11*
-
 The game must be based on an Object-Oriented approach using at least three classes and containing the following basic general features.  You can use other languages such as Java or Python.
 
 ## Basic Features
