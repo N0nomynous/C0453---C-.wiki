@@ -25,7 +25,15 @@ The game must be based on an Object-Oriented approach using at least three class
 ![image](https://github.com/N0nomynous/C0453---C-/assets/145754875/3580ad95-0113-43ba-a9de-b809595e7679)
 
 ## Use Case Descriptions 
-*This must be created before coding starts and you tutor should mark it before you start coding in week 11*
+| Use Case | Description |
+| ------------- | ------------- |
+| Start Game  | When the player clicks on the start button, the game starts.  |
+| Play Game | Once the game has started, the player is able to move the character up, down, left & right.  |
+| Object | The Object is to collect all the Burgers. |
+| Goal | The Goal is to enter the space diner once all the burgers have been collected. |
+| Wins| The player wins once every burger has been collected and the diner has been entered. |
+| Game Over/Lose | The player will lose anytime he comes in contact with any enemy. |
+| Restart | The player can restart or refresh the game anytime. |
 
 ## Game Class Diagram 
 *Game Class and Controllers: This must be reverse engineered after coding is completed*
