@@ -71,7 +71,7 @@ https://github.com/N0nomynous/C0453---C-/assets/145754875/195550ce-bab6-4473-af1
 
 # Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
+1. The game could contain a timer
 2. Improvement, Extension or limitation
 3. Improvement, Extension or limitation
 4. Improvement, Extension or limitation
