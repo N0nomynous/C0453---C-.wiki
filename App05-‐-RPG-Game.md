@@ -53,8 +53,10 @@ The game must be based on an Object-Oriented approach using at least three class
 ![image](https://github.com/N0nomynous/C0453---C-/assets/145754875/be45e4e3-c245-41b4-b28b-3d6f71e05ecb)
 #### Collected third Burger & flew into teleporter
 ![image](https://github.com/N0nomynous/C0453---C-/assets/145754875/cc45ca12-081e-4ecd-a15f-83544a29cf9d)
-
-
+#### Collected fourth Burger
+![image](https://github.com/N0nomynous/C0453---C-/assets/145754875/fada1647-268f-476d-8fd4-ef9b191f4fd1)
+#### Flying to the Diner
+![image](https://github.com/N0nomynous/C0453---C-/assets/145754875/b61cc1ee-db15-47b8-8765-e8cf4c439a6c)
 
 
 *A live demonstration or video of winning the game*
