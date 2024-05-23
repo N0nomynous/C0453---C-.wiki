@@ -15,7 +15,7 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
     * BMI = (weight in kg) / (height in metres)<sup>2</sup>
 6. Outputs the WHO (World Health Organisation) weight status as illustrated below
 
-| WHO Weight Status | BMI kg/m<sup>2</sup> |
+| Weight Status | BMI kg/m<sup>2</sup> |
 | ----- | ------- |
 | Underweight | < 18.50 |
 | Normal      | 18.5 - 24.9 |
@@ -45,8 +45,10 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ## Design
 ### UML Activity Diagram
 *The student should add an activity diagram here summarising the program activities*
+
 ### UML Class Diagram
-*The student should add a full class diagram here*
+![image](https://github.com/N0nomynous/C0453---C-/assets/145754875/29cff90e-7ce5-4bbb-8e4b-82e98db4c13d)
+
 ## Testing
 ### Console Screen Shots
 *The student should add one or more example screen shot(s) here which shows the application from start to finish*
