@@ -38,7 +38,7 @@ The game must be based on an Object-Oriented approach using at least three class
 | Restart | The player can restart or refresh the game anytime. |
 
 ## Game Class Diagram 
-![image](https://github.com/N0nomynous/C0453---C-/as
+![image](https://github.com/N0nomynous/C0453---C-/assets/145754875/722b48e1-e977-460a-8e98-dd0db7c1eaba)
 
 # Game Testing
 ## Example Finished Game
