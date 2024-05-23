@@ -36,10 +36,7 @@ The game must be based on an Object-Oriented approach using at least three class
 | Restart | The player can restart or refresh the game anytime. |
 
 ## Game Class Diagram 
-*Game Class and Controllers: This must be reverse engineered after coding is completed*
-
-## Game Class Diagram 
-*Sprites Inheritance: This must be reverse engineered after coding is completed*
+![image](https://github.com/N0nomynous/C0453---C-/assets/145754875/b5ad5adb-28e0-4673-8048-4739fa7f3927)
 
 # Game Testing
 ## Example Finished Game
