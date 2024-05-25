@@ -94,8 +94,7 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 | 16 | Normal weight  | stones = 10, pounds = 2, feet = 5, inches = 9 | BMI = 20.97 | 20.97 | Successful |
 | 17 | Overweight | stones = 15, pounds = 0, feet = 0, inches = 4 | BMI = 25.56 | 25.56 | Successful |
 | 18 | Overweight | stones = 12, pounds = 2, feet = 5, inches = 4 | BMI = 29.18 | 29.18 | Successful |
-
-| 19 | Obese Class I | stones = 13, pounds = 1, feet = 5, inches = 3 | BMI = 32.42 | 32.42 | Successful | |
+| 19 | Obese Class I | stones = 13, pounds = 1, feet = 5, inches = 3 | BMI = 32.42 | 32.42 | Successful |
 | 20 | Obese Class I | stones = 14, pounds = 2, feet = 5, inches = 4 | BMI = 33.99 | 33.99 | Successful |
 | 21 | Obese Class II | stones = 15, pounds = 2, feet = 4.8, inches = 6 | BMI = 36.85 | 36.85 | Successful |
 | 22 | Obese Class II | stones = 14, pounds = 1, feet = 5, inches = 2 | BMI = 36.03 | 36.03 | Successful |
