@@ -88,6 +88,19 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 | 10 | Obese Class 2 | height = 1.65, weight = 99 | BMI = 36.36 | 36.36 | Successful |
 | 11 | Obese Class 3 | height = 1.7, weight = 120 | BMI = 41.52 | 41.52 | Successful |
 | 12 | Obese Class 3 | height = 1.8, weight = 133 | BMI = 41.05 | 41.05 | Successful |
+| 13 | Underweight min | stones = 6, pounds = 133, feet = 5.6, inches = 7 | BMI = 41.05 | 41.05 | Successful |
+| 14 | Underweight max | stones = 8, pounds = 2, feet = 6, inches = 0 | BMI = 15.46 | 15.46 | Successful |
+| 15 | Normal weight | stones = 9, pounds = 4, feet = 5, inches = 8 | BMI = 19.77 | 19.77 | Successful |
+| 16 | Normal weight  | stones = 10, pounds = 2, feet = 5, inches = 9 | BMI = 20.97 | 20.97 | Successful |
+| 17 | Overweight | stones = 15, pounds = 0, feet = 0, inches = 4 | BMI = 25.56 | 25.56 | Successful |
+| 18 | Overweight | stones = 12, pounds = 2, feet = 5, inches = 4 | BMI = 29.18 | 29.18 | Successful |
+
+| 19 | Obese Class I | stones = 13, pounds = 1, feet = 5, inches = 3 | BMI = 32.42 | 32.42 | Successful | |
+| 20 | Obese Class I | stones = 14, pounds = 2, feet = 5, inches = 4 | BMI = 33.99 | 33.99 | Successful |
+| 21 | Obese Class II | stones = 15, pounds = 2, feet = 4.8, inches = 6 | BMI = 36.85 | 36.85 | Successful |
+| 22 | Obese Class II | stones = 14, pounds = 1, feet = 5, inches = 2 | BMI = 36.03 | 36.03 | Successful |
+| 23 | Obese Class III | stones = 17, pounds = 2, feet = 5, inches = 1 | BMI = 45.35 | 45.35 | Successful |
+| 24 | Obese Class III | stones = 15, pounds = 6, feet = 5, inches = 3 | BMI = 38.26 | 38.26 | Successful |
 
 ![image](https://github.com/N0nomynous/C0453---C-/assets/145754875/83042c46-9d4b-4099-b23f-7de192b8c7b5)
 ![image](https://github.com/N0nomynous/C0453---C-/assets/145754875/6458623e-160b-4a03-9ea8-91da2137790d)
@@ -101,6 +114,18 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ![image](https://github.com/N0nomynous/C0453---C-/assets/145754875/7e556dee-c1f2-4a06-b885-dfcf518d688e)
 ![image](https://github.com/N0nomynous/C0453---C-/assets/145754875/b136c08d-7416-4f82-9dd6-0b3cfdfb6cc2)
 ![image](https://github.com/N0nomynous/C0453---C-/assets/145754875/b8da97d4-d8d5-438b-82df-c3b5a1a3a1d2)
+![image](https://github.com/N0nomynous/C0453---C-/assets/145754875/a6cd8f26-2c13-4186-a3ac-3e56dd4ce4dd)
+![image](https://github.com/N0nomynous/C0453---C-/assets/145754875/5a05b053-87b2-45b8-972e-7857a92faa68)
+![image](https://github.com/N0nomynous/C0453---C-/assets/145754875/f63fa8e5-3d59-4e30-8e33-39023ff8bacf)
+![image](https://github.com/N0nomynous/C0453---C-/assets/145754875/3d928d1b-fe0b-45f3-bf18-62bc4ca8961c)
+![image](https://github.com/N0nomynous/C0453---C-/assets/145754875/0e270a4a-d3ac-45fe-b4e9-83cface7ce71)
+![image](https://github.com/N0nomynous/C0453---C-/assets/145754875/eda99826-09b9-4036-b92f-6775c3c5cbc6)
+![image](https://github.com/N0nomynous/C0453---C-/assets/145754875/182e877a-67ab-42fd-9694-fbaebcef2adc)
+![image](https://github.com/N0nomynous/C0453---C-/assets/145754875/5a139302-d058-414c-b7e6-760d75278229)
+![image](https://github.com/N0nomynous/C0453---C-/assets/145754875/02cec6a1-0231-47f9-b631-b00f71eba1b6)
+![image](https://github.com/N0nomynous/C0453---C-/assets/145754875/c32752a2-357f-481a-bd86-faa4e19f7984)
+![image](https://github.com/N0nomynous/C0453---C-/assets/145754875/64836226-4f9a-4be7-96ff-eee5baab40c0)
+![image](https://github.com/N0nomynous/C0453---C-/assets/145754875/633e9b87-1533-40e6-a4e6-d8fd3eea32c8)
 
 
 
