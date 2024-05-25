@@ -137,4 +137,4 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 2. Calculate more accurately
 3. define custom BMI to suit the users needs
 4. save feature
-5. better gui
+5. better GUI
